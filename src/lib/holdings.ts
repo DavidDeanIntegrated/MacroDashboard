@@ -1,4 +1,4 @@
-// Static portfolio holdings — reconciled from Robinhood on 2026-11-20
+// Static portfolio holdings — reconciled from Robinhood on 2026-12-07
 // Update quantities here when rebalancing
 
 import { getHistoricalBars } from './alpaca';
@@ -16,27 +16,27 @@ export interface Holding {
 }
 
 // Date the quantities below were last reconciled against the brokerage. Update with every holdings change.
-export const HOLDINGS_AS_OF = '2026-11-20';
+export const HOLDINGS_AS_OF = '2026-12-07';
 
 export const HOLDINGS: Holding[] = [
   { symbol: 'SOL',  qty: 0.00854, category: 'Crypto', costBasis: 1 / 0.00854 },
   { symbol: 'ZEC',  qty: 0.00115, category: 'Crypto', costBasis: 1 / 0.00115 },
   { symbol: 'USDC', qty: 1.02, category: 'Crypto' }, // Robinhood reports no recorded cost basis.
   { symbol: 'BTC',  qty: 0.00716019, category: 'Crypto', costBasis: 666.93 / 0.00716019 },
-  { symbol: 'VTI',  qty: 3.444809,     category: 'Broad Market', costBasis: 351.12 },
-  { symbol: 'SGOV', qty: 6.582229,   category: 'Dry Powder', costBasis: 100.48 },
+  { symbol: 'VTI',  qty: 3.662921,     category: 'Broad Market', costBasis: 350.69 },
+  { symbol: 'SGOV', qty: 5.726231,   category: 'Dry Powder', costBasis: 100.48 },
   { symbol: 'GLD',  qty: 1.635995,   category: 'Gold', costBasis: 440.35 },
   { symbol: 'VTV',  qty: 2.026699,   category: 'Value', costBasis: 209.22 },
   { symbol: 'VXUS', qty: 3.758219,   category: 'International', costBasis: 83.02 },
-  { symbol: 'NVDA', qty: 1.448760,   category: 'Quality Compounder', costBasis: 175.18 },
+  { symbol: 'NVDA', qty: 1.451540,   category: 'Quality Compounder', costBasis: 175.10 },
   { symbol: 'TSM',  qty: 0.434296,    category: 'Quality Compounder', costBasis: 313.06 },
-  { symbol: 'MSFT', qty: 0.517933,   category: 'Quality Compounder', costBasis: 388.95 },
+  { symbol: 'MSFT', qty: 0.518968,   category: 'Quality Compounder', costBasis: 389.16 },
   { symbol: 'PLTR', qty: 1.212096,   category: 'Quality Compounder', costBasis: 135.02 },
   { symbol: 'BCI',  qty: 8.189264,   category: 'Commodity', costBasis: 22.32 },
   // RKLB sold in full 2026-08-11 @ $77.61 (realized +$40.91)
   // RVI sold in full 2026-08-14 @ $28.51 (realized -$11.50)
   { symbol: 'ANT',  qty: 2,          category: 'High Conviction', costBasis: 91.02 },
-  { symbol: 'SPCX', qty: 4.2074,     category: 'Conviction Core', costBasis: 133.34 },
+  { symbol: 'SPCX', qty: 5.2074,     category: 'Conviction Core', costBasis: 130.78 },
 ];
 
 // Category display order and badge variants
